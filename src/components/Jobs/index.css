@@ -1,0 +1,133 @@
+.jobs-bg-container {
+  min-height: 87vh;
+  background-color: #000000;
+  padding: 36px 54px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+}
+.profile-and-filters-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.jobs-main-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-self: stretch;
+}
+.input-sm-container {
+  display: flex;
+  height: 40px;
+  width: 100%;
+  border: 1px solid #64748b;
+  background-color: #272727;
+  border-radius: 4px;
+}
+.input-lg-container {
+  display: none;
+  height: 40px;
+  width: 70%;
+  border: 1px solid #64748b;
+  background-color: #272727;
+  border-radius: 4px;
+}
+.search-input {
+  height: 100%;
+  width: 85%;
+  padding: 12px;
+  background-color: #000000;
+  border: none;
+  outline: none;
+  color: #f1f5f9;
+  font-family: Roboto;
+}
+.search-button {
+  border: none;
+  outline: none;
+  background-color: transparent;
+  width: 15%;
+}
+.search-icon {
+  color: #f1f5f9;
+  font-size: 20px;
+}
+.all-jobs-bg-container {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.no-jobs-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+.no-jobs-image {
+  width: 90%;
+}
+.no-jobs-heading {
+  color: #f8fafc;
+  font-family: Roboto;
+  font-size: 36px;
+  font-weight: 700;
+  margin: 8px 0px;
+}
+.no-jobs-description {
+  color: #64748b;
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 8px 0px;
+}
+.all-jobs-loader-container{
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+@media screen and (min-width: 768px) {
+  .no-jobs-image {
+    width: 80%;
+  }
+}
+@media screen and (min-width: 992px) {
+  .no-jobs-image {
+    width: 70%;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .jobs-bg-container {
+    flex-direction: row;
+    gap: 24px;
+  }
+  .profile-and-filters-container {
+    width: 25%;
+    align-items: flex-start;
+  }
+  .jobs-main-container {
+    width: 75%;
+    align-items: flex-start;
+  }
+  .input-lg-container {
+    display: flex;
+  }
+  .input-sm-container {
+    display: none;
+  }
+}
+@media screen and (min-width: 1056px) {
+  .jobs-main-container {
+    width: 70%;
+  }
+  .input-lg-container {
+    width: 40%;
+  }
+}

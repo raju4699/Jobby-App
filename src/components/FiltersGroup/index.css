@@ -1,0 +1,49 @@
+.horizontal-line {
+  border: 1px solid #64748b;
+  width: 100%;
+  margin: 36px 0px;
+}
+.filter-group-heading {
+  color: #f8fafc;
+  font-family: Roboto;
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0px;
+  margin-bottom: 24px;
+}
+.filter-group-list-container {
+  margin: 0px;
+  padding: 0px;
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.filter-group-list-item {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  height: 20px;
+}
+.checkbox-element {
+  height: 16px;
+  width: 16px;
+}
+.radio-element {
+  height: 18px;
+  width: 18px;
+}
+.filter-label-element {
+  color: #f8fafc;
+  font-family: Roboto;
+  font-size: 14px;
+  font-weight: 400;
+  margin: 0px;
+}
+.filter-radio-label-element {
+  color: #f8fafc;
+  font-family: Roboto;
+  font-size: 14px;
+  font-weight: 400;
+  margin-top: 3px;
+}

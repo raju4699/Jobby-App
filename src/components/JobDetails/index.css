@@ -1,0 +1,65 @@
+.job-details-bg-container {
+  min-height: 87vh;
+  background-color: #000000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.job-details-content-container {
+  width: 90%;
+}
+.similar-jobs-heading {
+  color: #f8fafc;
+  font-family: Roboto;
+  font-size: 32px;
+  font-weight: 700;
+}
+.similar-jobs-list-container {
+  margin: 12px 0px;
+  padding: 0px;
+  list-style-type: none;
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+}
+
+.job-details-failure-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+.job-details-failure-image {
+  width: 90%;
+}
+.job-details-failure-heading {
+  color: #f8fafc;
+  font-family: Roboto;
+  font-size: 36px;
+  font-weight: 700;
+  margin: 8px 0px;
+}
+.job-details-failure-description {
+  color: #64748b;
+  font-family: Roboto;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 8px 0px;
+}
+@media screen and (min-width: 768px) {
+  .job-details-failure-image {
+    width: 80%;
+  }
+}
+@media screen and (min-width: 992px) {
+  .job-details-failure-image {
+    width: 70%;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .job-details-content-container {
+    width: 75%;
+  }
+}

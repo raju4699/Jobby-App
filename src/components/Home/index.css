@@ -1,0 +1,79 @@
+.home-bg-container {
+  background-color: #121212;
+  height: 87vh;
+  display: flex;
+  flex-direction: column;
+}
+.home-content-container {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/home-sm-bg.png');
+  height: 100%;
+  background-size: 100% 100%;
+  padding: 32px 45px;
+}
+.home-heading {
+  color: #ffffff;
+  font-family: Roboto;
+  font-size: 36px;
+  font-weight: 700;
+  margin: 16px 0px;
+  width: 80%;
+}
+.home-description {
+  color: #cbd5e1;
+  font-family: Roboto;
+  font-size: 16px;
+  margin: 16px 0px;
+  width: 80%;
+}
+.home-button {
+  border: none;
+  outline: none;
+  background-color: #6366f1;
+  color: #ffffff;
+  font-family: Roboto;
+  font-weight: 600;
+  height: 35px;
+  width: 105px;
+  border-radius: 8px;
+  margin: 16px 0px;
+}
+.link-element {
+  text-decoration: none;
+}
+
+@media screen and (min-width: 786px) {
+  .home-content-container {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/home-lg-bg.png');
+    padding: 42px 56px;
+  }
+  .home-heading {
+    font-size: 45px;
+    width: 60%;
+  }
+  .home-description {
+    font-size: 20px;
+    width: 60%;
+  }
+  .home-button {
+    height: 40px;
+    width: 115px;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .home-content-container {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/home-lg-bg.png');
+    background-size: 80% 100%;
+    background-repeat: no-repeat;
+    background-position: right;
+    padding: 54px 64px;
+  }
+  .home-heading {
+    font-size: 56px;
+    width: 50%;
+  }
+  .home-description {
+    font-size: 24px;
+    width: 50%;
+  }
+}
